@@ -4,7 +4,11 @@ This project contains JPEG artifact restoration and a compact RDVQ-inspired lear
 
 ## Environment setup
 
-The working environment of the report uses Windows, Python 3.13.7, PyTorch 2.9.0+cu128, torchvision 0.24.0+cu128, and an NVIDIA RTX 5070. The package snapshot is `requirements.txt`.
+The working environment of the report uses Windows, Python 3.13.7, PyTorch 2.9.0+cu128, torchvision 0.24.0+cu128, and an NVIDIA RTX 5070.
+pytorch verison is installed by command
+```bash
+python -m pip install torch==2.9.0 torchvision==0.24.0 --index-url https://download.pytorch.org/whl/cu128
+```
 
 From the submission root in PowerShell:
 
@@ -45,6 +49,6 @@ Download images from https://huggingface.co/datasets/LeonYe/ADPPatches and extra
 
 Set `REUSE_CHECKPOINT = None` to train a fresh model. Match the architecture, seed, sample budget, epochs, learning rate, rate weight, and warm-start policy for the chosen experiment. Step 5 writes a new timestamped run directory. The checkpoint is selected by lowest hard-validation `MSE + rate_weight * estimated_bpp`.
 
-For rate-weight and codebook-size ablations, change one factor per study and keep the remaining experimental policy fixed. Run each selected checkpoint through the same validation/test protocol and Step 8. Combine each run's DNN entry from `jpeg_comparison/summary.json` into PSNR-versus-BPP and SSIM-versus-BPP plots. The existing comparison function plots one DNN checkpoint at a time, not all ablation checkpoints automatically.
+For rate-weight and codebook-size ablations, change one factor per study and keep the remaining experimental policy fixed. Run each selected checkpoint through the same validation/test protocol and Step 8. Combine each run's DNN entry into PSNR-versus-BPP and SSIM-versus-BPP plots.
 
 The seed helper seeds Python, NumPy, PyTorch, and CUDA, but does not enforce deterministic GPU algorithms. Fresh training can differ numerically between runs or environments; reproducing saved-checkpoint evaluation is the preferred way to verify reported results.
