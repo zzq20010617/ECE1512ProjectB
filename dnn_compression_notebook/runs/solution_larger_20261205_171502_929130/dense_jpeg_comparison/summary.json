@@ -1,0 +1,781 @@
+{
+  "metrics": [
+    {
+      "method": "DNN",
+      "images": 256,
+      "actual_bpp": 1.2651214599609375,
+      "mean_psnr": 31.62849708646536,
+      "mean_ssim": 0.9112232164479792,
+      "estimated_bpp": 1.9411436067894101
+    },
+    {
+      "method": "JPEG Q1",
+      "images": 256,
+      "actual_bpp": 1.5012588500976562,
+      "mean_psnr": 21.11229746043682,
+      "mean_ssim": 0.559918207465671,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q2",
+      "images": 256,
+      "actual_bpp": 1.5015029907226562,
+      "mean_psnr": 21.115258313715458,
+      "mean_ssim": 0.5602951000910252,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q3",
+      "images": 256,
+      "actual_bpp": 1.5214691162109375,
+      "mean_psnr": 21.45934821665287,
+      "mean_ssim": 0.5899405308300629,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q4",
+      "images": 256,
+      "actual_bpp": 1.5550155639648438,
+      "mean_psnr": 22.786116883158684,
+      "mean_ssim": 0.6392860881751403,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q5",
+      "images": 256,
+      "actual_bpp": 1.5901718139648438,
+      "mean_psnr": 24.145095020532608,
+      "mean_ssim": 0.6765012287069112,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q6",
+      "images": 256,
+      "actual_bpp": 1.6249847412109375,
+      "mean_psnr": 25.296290457248688,
+      "mean_ssim": 0.7031690262956545,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q7",
+      "images": 256,
+      "actual_bpp": 1.6585311889648438,
+      "mean_psnr": 25.7279856428504,
+      "mean_ssim": 0.72637318901252,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q8",
+      "images": 256,
+      "actual_bpp": 1.6912612915039062,
+      "mean_psnr": 26.03010106831789,
+      "mean_ssim": 0.7399959635222331,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q9",
+      "images": 256,
+      "actual_bpp": 1.7234039306640625,
+      "mean_psnr": 26.273852668702602,
+      "mean_ssim": 0.7523033565375954,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q10",
+      "images": 256,
+      "actual_bpp": 1.7551345825195312,
+      "mean_psnr": 26.78854838758707,
+      "mean_ssim": 0.7651045431848615,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q11",
+      "images": 256,
+      "actual_bpp": 1.7861480712890625,
+      "mean_psnr": 27.25746451318264,
+      "mean_ssim": 0.7763923490419984,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q12",
+      "images": 256,
+      "actual_bpp": 1.8161239624023438,
+      "mean_psnr": 27.78153009712696,
+      "mean_ssim": 0.7857777487952262,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q13",
+      "images": 256,
+      "actual_bpp": 1.8469390869140625,
+      "mean_psnr": 27.892587177455425,
+      "mean_ssim": 0.7944259650539607,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q14",
+      "images": 256,
+      "actual_bpp": 1.8741912841796875,
+      "mean_psnr": 28.170579455792904,
+      "mean_ssim": 0.801314102485776,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q15",
+      "images": 256,
+      "actual_bpp": 1.9036026000976562,
+      "mean_psnr": 28.395634092390537,
+      "mean_ssim": 0.8070328393951058,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q16",
+      "images": 256,
+      "actual_bpp": 1.9326248168945312,
+      "mean_psnr": 28.634653195738792,
+      "mean_ssim": 0.8134164151269943,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q17",
+      "images": 256,
+      "actual_bpp": 1.9605255126953125,
+      "mean_psnr": 28.90508883446455,
+      "mean_ssim": 0.8191657762508839,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q18",
+      "images": 256,
+      "actual_bpp": 1.9883575439453125,
+      "mean_psnr": 29.222934745252132,
+      "mean_ssim": 0.8245977661572397,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q19",
+      "images": 256,
+      "actual_bpp": 2.0143585205078125,
+      "mean_psnr": 29.37900833785534,
+      "mean_ssim": 0.8286354276351631,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q20",
+      "images": 256,
+      "actual_bpp": 2.0388717651367188,
+      "mean_psnr": 29.476458825170994,
+      "mean_ssim": 0.8325818465091288,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q21",
+      "images": 256,
+      "actual_bpp": 2.0672378540039062,
+      "mean_psnr": 29.613979004323483,
+      "mean_ssim": 0.837582575622946,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q22",
+      "images": 256,
+      "actual_bpp": 2.0926971435546875,
+      "mean_psnr": 29.852103136479855,
+      "mean_ssim": 0.8409813870675862,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q23",
+      "images": 256,
+      "actual_bpp": 2.1188735961914062,
+      "mean_psnr": 29.959892325103283,
+      "mean_ssim": 0.8444441645406187,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q24",
+      "images": 256,
+      "actual_bpp": 2.1441192626953125,
+      "mean_psnr": 30.155374191701412,
+      "mean_ssim": 0.8483277985360473,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q25",
+      "images": 256,
+      "actual_bpp": 2.1661911010742188,
+      "mean_psnr": 30.26721190661192,
+      "mean_ssim": 0.8510149335488677,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q26",
+      "images": 256,
+      "actual_bpp": 2.190399169921875,
+      "mean_psnr": 30.382348358631134,
+      "mean_ssim": 0.8538059750571847,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q27",
+      "images": 256,
+      "actual_bpp": 2.2159576416015625,
+      "mean_psnr": 30.52990233898163,
+      "mean_ssim": 0.8568965462036431,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q28",
+      "images": 256,
+      "actual_bpp": 2.24072265625,
+      "mean_psnr": 30.65329372137785,
+      "mean_ssim": 0.8596478556282818,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q29",
+      "images": 256,
+      "actual_bpp": 2.2612533569335938,
+      "mean_psnr": 30.746543131768703,
+      "mean_ssim": 0.8617514809593558,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q30",
+      "images": 256,
+      "actual_bpp": 2.2830886840820312,
+      "mean_psnr": 30.856754168868065,
+      "mean_ssim": 0.8640363807789981,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q31",
+      "images": 256,
+      "actual_bpp": 2.30450439453125,
+      "mean_psnr": 30.95862490683794,
+      "mean_ssim": 0.8661833021324128,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q32",
+      "images": 256,
+      "actual_bpp": 2.3265838623046875,
+      "mean_psnr": 31.065650463104248,
+      "mean_ssim": 0.8686094551812857,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q33",
+      "images": 256,
+      "actual_bpp": 2.3519134521484375,
+      "mean_psnr": 31.175002619624138,
+      "mean_ssim": 0.87107715732418,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q34",
+      "images": 256,
+      "actual_bpp": 2.3703460693359375,
+      "mean_psnr": 31.253709234297276,
+      "mean_ssim": 0.872542298398912,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q35",
+      "images": 256,
+      "actual_bpp": 2.3943023681640625,
+      "mean_psnr": 31.364175863564014,
+      "mean_ssim": 0.8745629761833698,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q36",
+      "images": 256,
+      "actual_bpp": 2.4185104370117188,
+      "mean_psnr": 31.489628963172436,
+      "mean_ssim": 0.876979700056836,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q37",
+      "images": 256,
+      "actual_bpp": 2.4335403442382812,
+      "mean_psnr": 31.550066992640495,
+      "mean_ssim": 0.8782481795642525,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q38",
+      "images": 256,
+      "actual_bpp": 2.4578018188476562,
+      "mean_psnr": 31.65583084523678,
+      "mean_ssim": 0.8800093159079552,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q39",
+      "images": 256,
+      "actual_bpp": 2.4761123657226562,
+      "mean_psnr": 31.70502369105816,
+      "mean_ssim": 0.881530721206218,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q40",
+      "images": 256,
+      "actual_bpp": 2.4877243041992188,
+      "mean_psnr": 31.747721508145332,
+      "mean_ssim": 0.8823361191898584,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q41",
+      "images": 256,
+      "actual_bpp": 2.5183258056640625,
+      "mean_psnr": 31.84470684826374,
+      "mean_ssim": 0.8845660206861794,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q42",
+      "images": 256,
+      "actual_bpp": 2.5323028564453125,
+      "mean_psnr": 31.88600216805935,
+      "mean_ssim": 0.8853559710551053,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q43",
+      "images": 256,
+      "actual_bpp": 2.5492095947265625,
+      "mean_psnr": 31.94951741397381,
+      "mean_ssim": 0.8867252292111516,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q44",
+      "images": 256,
+      "actual_bpp": 2.5767822265625,
+      "mean_psnr": 32.12012427300215,
+      "mean_ssim": 0.889031998347491,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q45",
+      "images": 256,
+      "actual_bpp": 2.5893936157226562,
+      "mean_psnr": 32.15757696330547,
+      "mean_ssim": 0.8897538750898093,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q46",
+      "images": 256,
+      "actual_bpp": 2.6148605346679688,
+      "mean_psnr": 32.23953106254339,
+      "mean_ssim": 0.8914795096497983,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q47",
+      "images": 256,
+      "actual_bpp": 2.626708984375,
+      "mean_psnr": 32.28606531769037,
+      "mean_ssim": 0.8923496184870601,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q48",
+      "images": 256,
+      "actual_bpp": 2.6423110961914062,
+      "mean_psnr": 32.32226999104023,
+      "mean_ssim": 0.8930065997410566,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q49",
+      "images": 256,
+      "actual_bpp": 2.671356201171875,
+      "mean_psnr": 32.43201842159033,
+      "mean_ssim": 0.8948509260080755,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q50",
+      "images": 256,
+      "actual_bpp": 2.6785125732421875,
+      "mean_psnr": 32.46142565459013,
+      "mean_ssim": 0.8953814636915922,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q51",
+      "images": 256,
+      "actual_bpp": 2.6861038208007812,
+      "mean_psnr": 32.49127522110939,
+      "mean_ssim": 0.8958783613052219,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q52",
+      "images": 256,
+      "actual_bpp": 2.71795654296875,
+      "mean_psnr": 32.59160178154707,
+      "mean_ssim": 0.8977198456414044,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q53",
+      "images": 256,
+      "actual_bpp": 2.7361984252929688,
+      "mean_psnr": 32.632981941103935,
+      "mean_ssim": 0.8984957516659051,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q54",
+      "images": 256,
+      "actual_bpp": 2.750579833984375,
+      "mean_psnr": 32.68876946717501,
+      "mean_ssim": 0.8995792942587286,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q55",
+      "images": 256,
+      "actual_bpp": 2.7728958129882812,
+      "mean_psnr": 32.700221836566925,
+      "mean_ssim": 0.9008421846665442,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q56",
+      "images": 256,
+      "actual_bpp": 2.7945709228515625,
+      "mean_psnr": 32.76293072849512,
+      "mean_ssim": 0.9020164324901998,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q57",
+      "images": 256,
+      "actual_bpp": 2.8197097778320312,
+      "mean_psnr": 32.82646843791008,
+      "mean_ssim": 0.9031208115629852,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q58",
+      "images": 256,
+      "actual_bpp": 2.84466552734375,
+      "mean_psnr": 32.92640324681997,
+      "mean_ssim": 0.9044255740009248,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q59",
+      "images": 256,
+      "actual_bpp": 2.8618545532226562,
+      "mean_psnr": 32.973669581115246,
+      "mean_ssim": 0.9052965417504311,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q60",
+      "images": 256,
+      "actual_bpp": 2.8849716186523438,
+      "mean_psnr": 33.042052410542965,
+      "mean_ssim": 0.9064706400968134,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q61",
+      "images": 256,
+      "actual_bpp": 2.916473388671875,
+      "mean_psnr": 33.08902382850647,
+      "mean_ssim": 0.907808170421049,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q62",
+      "images": 256,
+      "actual_bpp": 2.93402099609375,
+      "mean_psnr": 33.1465984210372,
+      "mean_ssim": 0.9088212510105222,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q63",
+      "images": 256,
+      "actual_bpp": 2.9672927856445312,
+      "mean_psnr": 33.22964462637901,
+      "mean_ssim": 0.9100711112841964,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q64",
+      "images": 256,
+      "actual_bpp": 2.9909896850585938,
+      "mean_psnr": 33.31645718961954,
+      "mean_ssim": 0.9113982217386365,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q65",
+      "images": 256,
+      "actual_bpp": 3.021881103515625,
+      "mean_psnr": 33.39912085980177,
+      "mean_ssim": 0.9125333221163601,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q66",
+      "images": 256,
+      "actual_bpp": 3.0539398193359375,
+      "mean_psnr": 33.48296010494232,
+      "mean_ssim": 0.9137530443258584,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q67",
+      "images": 256,
+      "actual_bpp": 3.0831146240234375,
+      "mean_psnr": 33.82953625917435,
+      "mean_ssim": 0.9151577218435705,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q68",
+      "images": 256,
+      "actual_bpp": 3.1214828491210938,
+      "mean_psnr": 33.92951761186123,
+      "mean_ssim": 0.9164866870269179,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q69",
+      "images": 256,
+      "actual_bpp": 3.1561737060546875,
+      "mean_psnr": 34.00724247843027,
+      "mean_ssim": 0.9175774222239852,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q70",
+      "images": 256,
+      "actual_bpp": 3.1971054077148438,
+      "mean_psnr": 34.11563511937857,
+      "mean_ssim": 0.9192198300734162,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q71",
+      "images": 256,
+      "actual_bpp": 3.2439117431640625,
+      "mean_psnr": 34.26232586055994,
+      "mean_ssim": 0.9208700296003371,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q72",
+      "images": 256,
+      "actual_bpp": 3.2729110717773438,
+      "mean_psnr": 34.34290574491024,
+      "mean_ssim": 0.9220559010282159,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q73",
+      "images": 256,
+      "actual_bpp": 3.3222732543945312,
+      "mean_psnr": 34.440387681126595,
+      "mean_ssim": 0.9233386621344835,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q74",
+      "images": 256,
+      "actual_bpp": 3.382720947265625,
+      "mean_psnr": 34.58362586051226,
+      "mean_ssim": 0.9251731445547193,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q75",
+      "images": 256,
+      "actual_bpp": 3.4019012451171875,
+      "mean_psnr": 34.64452012628317,
+      "mean_ssim": 0.9259268022142351,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q76",
+      "images": 256,
+      "actual_bpp": 3.4586181640625,
+      "mean_psnr": 34.786149486899376,
+      "mean_ssim": 0.9274927759543061,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q77",
+      "images": 256,
+      "actual_bpp": 3.5314102172851562,
+      "mean_psnr": 34.90772630274296,
+      "mean_ssim": 0.9296218026429415,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q78",
+      "images": 256,
+      "actual_bpp": 3.59783935546875,
+      "mean_psnr": 34.97906947880983,
+      "mean_ssim": 0.930985452607274,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q79",
+      "images": 256,
+      "actual_bpp": 3.6420059204101562,
+      "mean_psnr": 35.099216766655445,
+      "mean_ssim": 0.932559103006497,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q80",
+      "images": 256,
+      "actual_bpp": 3.722259521484375,
+      "mean_psnr": 35.27250515669584,
+      "mean_ssim": 0.9345288597978652,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q81",
+      "images": 256,
+      "actual_bpp": 3.8019027709960938,
+      "mean_psnr": 35.3674923107028,
+      "mean_ssim": 0.9364680657163262,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q82",
+      "images": 256,
+      "actual_bpp": 3.88092041015625,
+      "mean_psnr": 35.518572472035885,
+      "mean_ssim": 0.9381249793805182,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q83",
+      "images": 256,
+      "actual_bpp": 3.979827880859375,
+      "mean_psnr": 35.70132999122143,
+      "mean_ssim": 0.9400754389353096,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q84",
+      "images": 256,
+      "actual_bpp": 4.070640563964844,
+      "mean_psnr": 35.97450026869774,
+      "mean_ssim": 0.9419754655100405,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q85",
+      "images": 256,
+      "actual_bpp": 4.176094055175781,
+      "mean_psnr": 36.17298016697168,
+      "mean_ssim": 0.9440170982852578,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q86",
+      "images": 256,
+      "actual_bpp": 4.302787780761719,
+      "mean_psnr": 36.39472667872906,
+      "mean_ssim": 0.9463493213988841,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q87",
+      "images": 256,
+      "actual_bpp": 4.41925048828125,
+      "mean_psnr": 36.51632435619831,
+      "mean_ssim": 0.9484090982005,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q88",
+      "images": 256,
+      "actual_bpp": 4.598472595214844,
+      "mean_psnr": 36.79954094439745,
+      "mean_ssim": 0.9509940112475306,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q89",
+      "images": 256,
+      "actual_bpp": 4.730598449707031,
+      "mean_psnr": 37.06929809600115,
+      "mean_ssim": 0.9533443013206124,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q90",
+      "images": 256,
+      "actual_bpp": 4.96832275390625,
+      "mean_psnr": 37.474899619817734,
+      "mean_ssim": 0.9562937377486378,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q91",
+      "images": 256,
+      "actual_bpp": 5.184730529785156,
+      "mean_psnr": 37.83598519861698,
+      "mean_ssim": 0.9592148347292095,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q92",
+      "images": 256,
+      "actual_bpp": 5.411094665527344,
+      "mean_psnr": 38.24211487174034,
+      "mean_ssim": 0.9621706244070083,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q93",
+      "images": 256,
+      "actual_bpp": 5.7806396484375,
+      "mean_psnr": 38.782581970095634,
+      "mean_ssim": 0.9657810926437378,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q94",
+      "images": 256,
+      "actual_bpp": 6.247001647949219,
+      "mean_psnr": 39.40689881145954,
+      "mean_ssim": 0.9696481435094029,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q95",
+      "images": 256,
+      "actual_bpp": 6.805145263671875,
+      "mean_psnr": 40.149043291807175,
+      "mean_ssim": 0.9736892206128687,
+      "estimated_bpp": null
+    }
+  ],
+  "used_codewords": 223,
+  "dnn_coding_modes": {
+    "zlib": 256,
+    "arithmetic-left": 0,
+    "arithmetic-up": 0
+  },
+  "codebook_size": 256,
+  "jpeg_subsampling": 0,
+  "rate_definition": "DNN: compressed latent payload bytes only; JPEG: complete JPEG file bytes; shared model excluded"
+}

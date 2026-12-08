@@ -1,0 +1,7 @@
+{
+  "epochs": 40,
+  "lr": 0.0002,
+  "rate_weight": 0.0001,
+  "temperature_start": 0.03155946731567383,
+  "temperature_end": 0.006311893463134766
+}
